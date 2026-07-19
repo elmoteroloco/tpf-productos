@@ -12,14 +12,44 @@ public class ProductoService {
 
     private final List<Producto> productos = new ArrayList<>();
 
-    public ProductoService() {
-        productos.add(new Producto(
-                1L,
-                "Notebook Lenovo",
-                1250000.0,
-                8));
-    }
+public ProductoService() {
 
+    productos.add(new Producto(
+            1L,
+            "Café Colombia Premium 1 kg",
+            18500.0,
+            25));
+
+    productos.add(new Producto(
+            2L,
+            "Té Earl Grey 100 saquitos",
+            7200.0,
+            18));
+
+    productos.add(new Producto(
+            3L,
+            "Azúcar Mascabo 1 kg",
+            3100.0,
+            40));
+
+    productos.add(new Producto(
+            4L,
+            "Whisky Escocés 750 ml",
+            68500.0,
+            8));
+
+    productos.add(new Producto(
+            5L,
+            "Jamón Cocido Feteado 500 g",
+            8900.0,
+            12));
+
+    productos.add(new Producto(
+            6L,
+            "Queso Cheddar Feteado 500 g",
+            9600.0,
+            10));
+}
     public List<Producto> obtenerProductos() {
         return productos;
     }
