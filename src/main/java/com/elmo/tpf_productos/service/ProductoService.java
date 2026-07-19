@@ -53,4 +53,14 @@ public ProductoService() {
     public List<Producto> obtenerProductos() {
         return productos;
     }
+public Producto obtenerProductoPorId(Long id) {
+
+    for (Producto producto : productos) {
+        if (producto.getId().equals(id)) {
+            return producto;
+        }
+    }
+
+    return null;
+}
 }
