@@ -63,4 +63,32 @@ public Producto obtenerProductoPorId(Long id) {
 
     return null;
 }
+public Producto agregarProducto(Producto producto) {
+
+    productos.add(producto);
+
+    return producto;
+}
+public Producto actualizarProducto(Long id, Producto productoActualizado) {
+
+    for (Producto producto : productos) {
+
+        if (producto.getId().equals(id)) {
+
+            producto.setNombre(productoActualizado.getNombre());
+            producto.setPrecio(productoActualizado.getPrecio());
+            producto.setStock(productoActualizado.getStock());
+
+            return producto;
+        }
+    }
+
+    return null;
+}
+public boolean eliminarProducto(Long id) {
+
+    return productos.removeIf(
+            producto -> producto.getId().equals(id)
+    );
+}
 }
